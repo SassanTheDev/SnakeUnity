@@ -1,0 +1,27 @@
+.vs/
+.vsconfig
+Assembly-CSharp.csproj
+Bin/
+Library/
+Logs/
+Packages/
+ProjectSettings/
+QuickPongUnity.sln
+UserSettings/
+obj/
+Assets/Scenes/
+Assets/Settings/
+Assets/TextMesh Pro/
+*.asset
+*.asset.meta
+*.inputactions
+*.inputactions.meta
+*.meta
+*.unity
+*.physicsMaterial2D
+Binaries/
+SnakeUnity.sln
+Assets/Data/
+Assets/Settings/
+*.meta
+*.asset
